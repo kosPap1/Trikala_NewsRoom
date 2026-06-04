@@ -15,4 +15,4 @@ def load_sources() -> list[dict]:
     with open(path, "r", encoding="utf-8") as f:
         data = yaml.safe_load(f) or {}
 
-    return [s for s in data.get("sources", []) if s.get("enabled", False)]
+    return data.get("sources", [])

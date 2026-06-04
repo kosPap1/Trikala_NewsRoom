@@ -9,6 +9,7 @@ Trikala News collects articles from curated local sources, extracts and normaliz
 ## Features
 
 - YAML-configured local news sources.
+- Scraper discovery scans every configured source in `config/sources.yaml`.
 - Article extraction with URL normalization, excerpt/body cleanup, dates, and duplicate state.
 - Conservative deterministic classification focused on editorial precision.
 - Separate category, location, geo-scope, story-type, confidence, and review metadata.
@@ -124,6 +125,10 @@ The pipeline can attempt to start a Docker container named `ollama` when Docker 
 ```bash
 python -m unittest discover -s tests
 ```
+
+## License
+
+This project is licensed under the GNU Affero General Public License v3.0 only. See [LICENSE](LICENSE).
 
 ## GitHub Upload
 
