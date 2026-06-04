@@ -1,0 +1,90 @@
+{
+  "ελάτη": {
+    "canonical": "elati",
+    "area": "pyli",
+    "aliases": ["ελάτη", "ελατη", "elati", " τίρνα"]
+  },
+  "περτούλι": {
+    "canonical": "pertouli",
+    "area": "pyli",
+    "aliases": ["περτούλι", "περτουλι", "pertouli"]
+  },
+  "νεραϊδοχώρι": {
+    "canonical": "neraidoxori",
+    "area": "pyli",
+    "aliases": ["νεραϊδοχωρι", "νεραϊδοχώρι", "neraidoxori"]
+  },
+  "γαρδίκι": {
+    "canonical": "gardiki",
+    "area": "pyli",
+    "aliases": ["γαρδίκι", "γαρδικι", "gardiki"]
+  },
+  "μετέωρα": {
+    "canonical": "meteora",
+    "area": "meteora",
+    "aliases": ["μετεωρα", "μετέωρα", "meteora"]
+  },
+  "καλαμπάκα": {
+    "canonical": "kalampaka",
+    "area": "meteora",
+    "aliases": ["καλαμπακα", "καλαμπάκα", "kalampaka"]
+  },
+  "καστράκι": {
+    "canonical": "kastraki",
+    "area": "meteora",
+    "aliases": ["καστράκι", "καστρακι", "kastraki"]
+  },
+  "πύλη": {
+    "canonical": "pyli",
+    "area": "pyli",
+    "aliases": ["πύλη", "πυλη", "pyli"]
+  },
+  "φαρκαδόνα": {
+    "canonical": "farkadona",
+    "area": "farkadona",
+    "aliases": ["φαρκαδόνα", "φαρκαδονα", "farkadona"]
+  },
+  "τρίκαλα": {
+    "canonical": "trikala",
+    "area": "trikala",
+    "aliases": ["τρίκαλα", "τρικαλα", "trikala"]
+  },
+"δήμος μετεώρων": {
+  "canonical": "meteora",
+  "area": "meteora",
+  "aliases": [
+    "δήμος μετεώρων",
+    "δημος μετεωρων",
+    "δήμο μετεώρων",
+    "Δήμο Μετεώρων",
+    "δήμου μετεώρων",
+    "δημου μετεωρων"
+  ]
+},
+"δήμος τρικκαίων": {
+  "canonical": "trikala",
+  "area": "trikala",
+  "aliases": [
+    "δήμος τρικκαίων",
+    "δημος τρικκαιων",
+    "δήμο τρικκαίων",
+    "δημο τρικκαιων",
+    "δήμου τρικκαίων",
+    "δημου τρικκαιων",
+    "δήμος τρικάλων",
+    "δημος τρικαλων",
+    "δήμο τρικάλων",
+    "δημο τρικαλων"
+  ]
+},
+"δήμος πύλης": {
+  "canonical": "pyli",
+  "area": "pyli",
+  "aliases": ["δήμος πύλης", "δημος πυλης"]
+},
+"δήμος φαρκαδόνας": {
+  "canonical": "farkadona",
+  "area": "farkadona",
+  "aliases": ["δήμος φαρκαδόνας", "δημος φαρκαδονας"]
+}
+}

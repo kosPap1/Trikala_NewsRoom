@@ -1,0 +1,130 @@
+sources:
+  - key: trikalavoice
+    name: TrikalaVoice
+    base_url: "https://www.trikalavoice.gr/"
+    enabled: true
+    tier: core
+    geo_focus: [trikala]
+    listing_mode: homepage_links
+    allowed_domains: ["trikalavoice.gr", "www.trikalavoice.gr"]
+    notes: "Strong volume, local news, parapolitics"
+
+  - key: trikalanews
+    name: TrikalaNews
+    base_url: "https://www.trikalanews.gr/"
+    enabled: true
+    tier: core
+    geo_focus: [trikala]
+    listing_mode: homepage_links
+    allowed_domains: ["trikalanews.gr", "www.trikalanews.gr"]
+    notes: "Strong local reporting"
+
+  - key: trikalaola
+    name: TrikalaOla
+    base_url: "https://www.trikalaola.gr/"
+    enabled: true
+    tier: core
+    geo_focus: [trikala]
+    listing_mode: homepage_links
+    allowed_domains: ["trikalaola.gr", "www.trikalaola.gr"]
+    notes: "Broad local coverage"
+
+  - key: trikalaonline
+    name: TrikalaOnline
+    base_url: "https://www.trikalaonline.gr/"
+    enabled: true
+    tier: core
+    geo_focus: [trikala]
+    listing_mode: homepage_links
+    allowed_domains: ["trikalaonline.gr", "www.trikalaonline.gr"]
+    notes: "General local coverage"
+
+  - key: trikalafocus
+    name: TrikalaFocus
+    base_url: "https://www.trikalafocus.gr/"
+    enabled: true
+    tier: secondary
+    geo_focus: [trikala]
+    listing_mode: homepage_links
+    allowed_domains: ["trikalafocus.gr", "www.trikalafocus.gr"]
+    notes: "Editorial/local mix"
+
+  - key: trikalaerevna
+    name: TrikalaErevna
+    base_url: "https://www.trikalaerevna.gr/"
+    enabled: true
+    tier: secondary
+    geo_focus: [trikala]
+    listing_mode: homepage_links
+    allowed_domains: ["trikalaerevna.gr", "www.trikalaerevna.gr"]
+    notes: "Useful local reporting"
+
+  - key: trikalaopinion
+    name: TrikalaOpinion
+    base_url: "https://trikalaopinion.gr/"
+    enabled: true
+    tier: secondary
+    geo_focus: [trikala]
+    listing_mode: homepage_links
+    allowed_domains: ["trikalaopinion.gr", "www.trikalaopinion.gr"]
+    notes: "Opinion/parapolitics signal"
+
+  - key: kalabakacity
+    name: KalabakaCity
+    base_url: "https://www.kalabakacity.gr/"
+    enabled: true
+    tier: geo
+    geo_focus: [meteora]
+    listing_mode: homepage_links
+    allowed_domains: ["kalabakacity.gr", "www.kalabakacity.gr"]
+    notes: "Kalampaka and Meteora focus"
+
+  - key: tameteora
+    name: Ta Meteora
+    base_url: "https://www.tameteora.gr/"
+    enabled: true
+    tier: geo
+    geo_focus: [meteora]
+    listing_mode: homepage_links
+    allowed_domains: ["tameteora.gr", "www.tameteora.gr"]
+    notes: "Meteora area coverage with filtering needed"
+
+  - key: stagonnews
+    name: Stagon News
+    base_url: "https://www.stagonnews.gr/"
+    enabled: true
+    tier: geo
+    geo_focus: [meteora]
+    listing_mode: homepage_links
+    allowed_domains: ["stagonnews.gr", "www.stagonnews.gr"]
+    notes: "More news-oriented Meteora coverage"
+
+  - key: pylinews
+    name: Pyli News
+    base_url: "https://pylinews.gr/"
+    enabled: true
+    tier: geo
+    geo_focus: [pyli]
+    listing_mode: homepage_links
+    allowed_domains: ["pylinews.gr", "www.pylinews.gr"]
+    notes: "Critical for Pyli municipality"
+
+  - key: farkadonaday
+    name: Farkadona Day
+    base_url: "https://farkadonaday.gr/"
+    enabled: true
+    tier: geo
+    geo_focus: [farkadona]
+    listing_mode: homepage_links
+    allowed_domains: ["farkadonaday.gr", "www.farkadonaday.gr"]
+    notes: "Critical for Farkadona municipality"
+
+  - key: ekalampaka
+    name: eKalampaka
+    base_url: "https://www.ekalampaka.gr/"
+    enabled: false
+    tier: disabled
+    geo_focus: [meteora]
+    listing_mode: homepage_links
+    allowed_domains: ["ekalampaka.gr", "www.ekalampaka.gr"]
+    notes: "Disabled for technical reasons"
